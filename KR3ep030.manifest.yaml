@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep030/v1
 canonical_location: https://kanripo.org/bkk/KR3ep030/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 診餘舉隅錄
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep030_000.yaml, hash: 'sha256:c7438aad80368e6e522b90abd832c23152c8fec2ee0bdc659bbe0ca5db20e0a1'}
-  - {seq: 1, filename: KR3ep030_001.yaml, hash: 'sha256:1b7d7b55cbce1e46102c51831706dc7d9356cd4f513d6900603cd2cf892aa7ec'}
-  - {seq: 3, filename: KR3ep030_003.yaml, hash: 'sha256:11f232ef7c59be512a28ace07b78833bff2307452314b2e4797ebe6386c13d9f'}
+  - {seq: 0, filename: KR3ep030_000.yaml, hash: 'sha256:8bd2d43f7bad9ffd861dc0178f3d695c70a9f285413e86511bfdb719070d924c'}
+  - {seq: 1, filename: KR3ep030_001.yaml, hash: 'sha256:5a2e03b79e0fe9392ab322ca030f9785810c965749a6ba856f157b2a6bb4714e'}
+  - {seq: 3, filename: KR3ep030_003.yaml, hash: 'sha256:56eb4358271c59a16c22ff538931be521bcba04475150f43cec45336f73a6d3e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep030_000.markers.yaml, hash: 'sha256:f6bdd174aadc18a6209b294f0b50a4913f01c545fd3cab8483b79acc0ae4d44c'}
-  - {seq: 1, role: markers, filename: assets/KR3ep030_001.markers.yaml, hash: 'sha256:5e11a348e56df269436d2153b938605cf2c2e7536a105e1640e2719189c9b8c8'}
-  - {seq: 3, role: markers, filename: assets/KR3ep030_003.markers.yaml, hash: 'sha256:d0cdb0cfbcaccd65c471dd1b92e33dd45beef7107ff008a735e6dec1eaff42a7'}
+  - {seq: 0, role: markers, filename: assets/KR3ep030_000.markers.yaml, hash: 'sha256:ce5942ecb430a9aa2c069b866d12e6cee6dc58c560be7c146f83b7d53f241567'}
+  - {seq: 1, role: markers, filename: assets/KR3ep030_001.markers.yaml, hash: 'sha256:7b640e44b7c56257122fa00118750fb549ec7b22632055457de9c55e861a6723'}
+  - {seq: 3, role: markers, filename: assets/KR3ep030_003.markers.yaml, hash: 'sha256:6f0e7a932aaa2c29f747733618d7a1b43740cf899d784b02829ac0eb9abed8b3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -615,4 +615,7 @@ table_of_contents:
   label: 病有定憑治無定格證
   type: section
   level: 2
-hash: sha256:8a8b8967884020b52741305250dad58aab272f09cbb3b3b5d9e2d19ec94d419e
+hash: sha256:6713214314460bb18806f98edbc10269da47829c2266c8aa1ec6b71446910169
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
